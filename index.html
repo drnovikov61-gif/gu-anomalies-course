@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -38,6 +38,8 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 .testbtn{display:block;text-align:center;background:var(--acc);color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:700;margin:18px 0;border:none;cursor:pointer;width:100%;font-size:16px}
 .testbtn:hover{filter:brightness(1.1)}
 .testnote{text-align:center;color:var(--mut);font-size:13px;margin:-12px 0 18px}
+.navrow{display:flex;gap:10px;margin:26px 0 40px}
+.navrow a{flex:1;text-align:center;padding:10px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;background:#fff;font-size:14px}
 @media(max-width:900px){
   .layout{grid-template-columns:1fr;padding-top:0}
   aside.map{display:none}
@@ -63,7 +65,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 </div></div>
 
 <div class="chips">
-<a href="#top">Home</a><a href="#m1">M1 Foundations</a>
+<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Kidneys</a><a href="#m3">M3 Ureters &amp; VUR</a>
 </div>
 
 <div class="layout">
@@ -74,7 +76,20 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <a href="#m1-derivatives">3. Derivatives</a>
 <a href="#m1-mechanisms">4. Mechanisms of CAKUT</a>
 <a href="#m1-practice">5. Clinical Relevance</a>
-<div class="mod" style="color:var(--mut);font-weight:500;margin-top:14px">Modules 2–6 will follow</div>
+<div class="mod"><a href="#m2">Module 2 · Congenital Anomalies of the Kidneys</a></div>
+<a href="#m2-duplex">1. Duplex Kidney</a>
+<a href="#m2-agenesis">2. Renal Agenesis</a>
+<a href="#m2-hypoplasia">3. Renal Hypoplasia</a>
+<a href="#m2-dysplasia">4. Renal Dysplasia &amp; MCDK</a>
+<a href="#m2-ectopia">5. Ectopic Kidney</a>
+<a href="#m2-fusion">6. Horseshoe &amp; Crossed Ectopia</a>
+<div class="mod"><a href="#m3">Module 3 · Ureters &amp; Vesicoureteral Reflux</a></div>
+<a href="#m3-upjo">1. UPJO and Hydronephrosis</a>
+<a href="#m3-vur">2. Vesicoureteral Reflux</a>
+<a href="#m3-megaureter">3. Congenital Megaureter</a>
+<a href="#m3-ureterocele">4. Ureterocele</a>
+<a href="#m3-ectopic">5. Ectopic Ureter</a>
+<div class="mod" style="color:var(--mut);font-weight:500;margin-top:14px">Modules 4–6 will follow</div>
 </aside>
 
 <main>
@@ -166,15 +181,202 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
   <button class="testbtn" onclick="openTest(event,'exam',1)" style="flex:1;background:#d64545">Exam Mode M1 (10 Q, 15 min)</button>
 </div>
 <div class="testnote">Open book · answers &amp; explanations shown after submission in Practice mode</div>
+<div class="navrow"><a href="#top">Contents</a><a href="#m2">Next: Module 2</a></div>
+
+<div class="mhead" id="m2"><div class="num">MODULE 2</div><h2>Congenital Anomalies of the Kidneys</h2><p>Duplex kidney · Renal agenesis · Hypoplasia · Dysplasia &amp; MCDK · Ectopia · Fusion anomalies</p></div>
+
+<section id="m2-duplex">
+<h3 class="sec">1. Duplex Kidney and Duplicated Collecting System</h3>
+<div class="hook">A duplex kidney is the most important anomaly in routine general urology practice. One kidney has two collecting systems. The key clinical question is always: is the duplication incomplete or complete, and is either moiety obstructed or refluxing?</div>
+<div class="talk">
+<p>Incomplete duplication: two ureters unite before entering the bladder, forming a Y-shaped ureter. It is often asymptomatic and found incidentally.</p>
+<p>Complete duplication: two separate ureters drain the kidney and open separately into the bladder or in an ectopic location. It follows the Weigert-Meyer law.</p>
+</div>
+<table>
+<tr><th>Feature</th><th>Upper pole moiety</th><th>Lower pole moiety</th></tr>
+<tr><td>Weigert-Meyer opening</td><td>Opens lower and more medially (ectopic site or ureterocele)</td><td>Opens higher and more laterally (near normal trigone)</td></tr>
+<tr><td>Intramural tunnel</td><td>Longer or ectopic; prone to obstruction and ureterocele</td><td>Short tunnel; prone to vesicoureteral reflux</td></tr>
+<tr><td>Typical problem</td><td>Obstruction, ureterocele, hydronephrosis, recurrent UTI</td><td>Vesicoureteral reflux, pyelonephritis, scarring</td></tr>
+</table>
+<div class="talk">
+<p>Clinical presentations include asymptomatic finding, recurrent UTIs, hydronephrosis, vesicoureteral reflux, ureterocele, and ectopic ureter. In a girl with a complete duplex system and a normally functioning bladder, continuous urinary leakage despite normal voiding strongly suggests an ectopic upper pole ureter opening below the sphincter (into the vestibule or vagina).</p>
+</div>
+<ul class="ref">
+<li><b>Diagnosis:</b> Ultrasound first (hydronephrosis, two moieties, ureterocele). VCUG if VUR is suspected. MR urography or CT urography for anatomy. Functional imaging (DMSA or MAG3) to assess the function of each moiety.</li>
+<li><b>Treatment:</b> observation in uncomplicated asymptomatic cases; treat VUR or obstruction when present; endoscopic puncture of ureterocele in selected cases; heminephrectomy of the upper or lower pole if that moiety is severely damaged and poorly functioning.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: In complete duplication, upper pole = obstruction/ureterocele/ectopic ureter; lower pole = vesicoureteral reflux.</div>
+</section>
+
+<section id="m2-agenesis">
+<h3 class="sec">2. Renal Agenesis</h3>
+<div class="talk">
+<p>Renal agenesis is the complete absence of development of one or both kidneys. It results from failure of ureteric bud formation or failure of interaction with the metanephric blastema.</p>
+<p>Unilateral renal agenesis is usually asymptomatic and discovered incidentally. The solitary kidney undergoes compensatory enlargement. It may be associated with genital tract anomalies. Bilateral renal agenesis causes severe oligohydramnios or anhydramnios, pulmonary hypoplasia, and severe neonatal respiratory failure; in most cases it is lethal.</p>
+</div>
+<ul class="ref">
+<li><b>Diagnosis:</b> antenatal or postnatal ultrasound; MRI in selected cases; evaluation of the contralateral kidney and genital tract.</li>
+<li><b>Management of unilateral agenesis:</b> no surgery; monitor blood pressure, renal function, and urinalysis for proteinuria; avoid nephrotoxic drugs; periodic ultrasound when indicated.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: A patient with a solitary congenital kidney must be evaluated for genital tract anomalies and anomalies of the remaining kidney.</div>
+</section>
+
+<section id="m2-hypoplasia">
+<h3 class="sec">3. Renal Hypoplasia</h3>
+<div class="talk">
+<p>Renal hypoplasia is a congenitally small kidney with a reduced number of nephrons due to incomplete development. It may be unilateral or bilateral.</p>
+</div>
+<ul class="ref">
+<li><b>Clinical features:</b> often asymptomatic; hypertension; reduced renal function; recurrent UTIs in some patients; proteinuria; chronic kidney disease, especially in bilateral disease.</li>
+<li><b>Diagnosis:</b> ultrasound shows reduced kidney size; DMSA scan assesses cortical function and differential function; serum creatinine and eGFR; blood pressure measurement.</li>
+<li><b>Treatment:</b> blood pressure control; management of proteinuria; prevention and treatment of UTIs; monitoring of renal function; nephrology referral in CKD.</li>
+</ul>
+</section>
+
+<section id="m2-dysplasia">
+<h3 class="sec">4. Renal Dysplasia and Multicystic Dysplastic Kidney (MCDK)</h3>
+<div class="talk">
+<p>Renal dysplasia is abnormal differentiation of renal tissue, resulting in disorganized architecture and abnormal parenchyma. Multicystic dysplastic kidney is a common severe unilateral form, with multiple cysts of varying sizes and non-functioning or poorly functioning tissue.</p>
+</div>
+<ul class="ref">
+<li><b>Clinical features:</b> abdominal mass in infants; antenatal detection; asymptomatic presentation; occasionally associated with contralateral urinary tract anomalies.</li>
+<li><b>Diagnosis:</b> antenatal and postnatal ultrasound; DMSA scintigraphy in selected cases.</li>
+<li><b>Treatment:</b> most unilateral MCDK cases are managed conservatively with periodic follow-up, blood pressure monitoring, and monitoring of the contralateral kidney; surgery is rarely needed.</li>
+</ul>
+</section>
+
+<section id="m2-ectopia">
+<h3 class="sec">5. Ectopic Kidney</h3>
+<div class="talk">
+<p>An ectopic kidney is located outside its normal lumbar position: pelvic, iliac, abdominal, or rarely thoracic. It results from abnormal ascent or migration during embryogenesis and often has an abnormal blood supply.</p>
+</div>
+<ul class="ref">
+<li><b>Clinical features:</b> usually asymptomatic; abdominal or pelvic pain; recurrent UTIs; renal stones; hydronephrosis; abnormal vascular supply.</li>
+<li><b>Diagnosis:</b> ultrasound; CT urography or MRI when indicated; nuclear scintigraphy in selected cases.</li>
+<li><b>Treatment:</b> no treatment for an asymptomatic ectopic kidney with preserved function; treat significant obstruction, recurrent infections, stones, or complications affecting renal function.</li>
+</ul>
+</section>
+
+<section id="m2-fusion">
+<h3 class="sec">6. Horseshoe Kidney and Crossed Renal Ectopia</h3>
+<div class="talk">
+<p>Horseshoe kidney is a fusion anomaly in which the lower poles of both kidneys are fused, usually by an isthmus. During ascent the isthmus is blocked by the inferior mesenteric artery, so the kidney remains lower than normal.</p>
+<p>Crossed renal ectopia is a condition in which one kidney is located on the opposite side of the body from its normal position and often fuses with the kidney on that side.</p>
+</div>
+<ul class="ref">
+<li><b>Horseshoe kidney features:</b> often asymptomatic; recurrent UTIs; hydronephrosis; renal calculi; abdominal pain; associated ureteropelvic junction obstruction and vesicoureteral reflux.</li>
+<li><b>Diagnosis:</b> ultrasound, CT urography, MRI.</li>
+<li><b>Treatment:</b> directed at complications: stone treatment, management of obstruction, antibiotics for UTIs, observation for uncomplicated cases.</li>
+</ul>
+</section>
+
+<div style="display:flex;gap:12px;margin:18px 0">
+  <button class="testbtn" onclick="openTest(event,'practice',2)" style="flex:1">Take Practice Test 2</button>
+  <button class="testbtn" onclick="openTest(event,'exam',2)" style="flex:1;background:#d64545">Exam Mode M2 (10 Q, 15 min)</button>
+</div>
+<div class="testnote">Open book · answers &amp; explanations shown after submission in Practice mode</div>
+<div class="navrow"><a href="#m1">Back: Module 1</a><a href="#top">Contents</a><a href="#m3">Next: Module 3</a></div>
+
+<div class="mhead" id="m3"><div class="num">MODULE 3</div><h2>Congenital Anomalies of the Ureters and Vesicoureteral Reflux</h2><p>UPJO and hydronephrosis · Vesicoureteral reflux · Megaureter · Ureterocele · Ectopic ureter</p></div>
+
+<section id="m3-upjo">
+<h3 class="sec">1. Ureteropelvic Junction Obstruction (UPJO) and Hydronephrosis</h3>
+<div class="hook">Congenital UPJO is one of the most common causes of antenatally detected hydronephrosis. The practical question in a child with hydronephrosis is simple: is the dilation stable and the kidney growing normally, or is obstruction damaging the kidney right now?</div>
+<div class="talk">
+<p>Ureteropelvic junction obstruction is a congenital or acquired narrowing or functional obstruction at the junction between the renal pelvis and the ureter. It impairs urine drainage from the kidney.</p>
+<p>Causes include intrinsic narrowing of the UPJ, abnormal smooth muscle development, abnormal peristalsis, a congenital fibrotic or stenotic segment, and crossing vessels in selected patients.</p>
+</div>
+<table>
+<tr><th>Age group</th><th>Typical clinical features</th></tr>
+<tr><td>Neonates and infants</td><td>Antenatal hydronephrosis; occasional abdominal mass; urinary tract infection</td></tr>
+<tr><td>Older children</td><td>Intermittent flank pain; pain after increased fluid intake; nausea or vomiting; recurrent UTIs; renal stones</td></tr>
+</table>
+<ul class="ref">
+<li><b>Diagnosis:</b> renal ultrasound assesses hydronephrosis and parenchymal thickness; diuretic renography (MAG3) evaluates drainage and differential renal function; MR urography in selected cases; CT for stones or vascular anatomy.</li>
+<li><b>Conservative management:</b> observation in selected patients with preserved function and stable or improving dilation; serial ultrasound; functional assessment when indicated.</li>
+<li><b>Surgical treatment:</b> dismembered pyeloplasty (Anderson-Hynes) is the standard reconstructive operation.</li>
+<li><b>Indications for surgery:</b> progressive hydronephrosis; impaired or declining differential renal function; poor drainage on functional imaging with other findings; recurrent infections; significant symptoms; evidence of obstructive damage.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: Mild antenatal hydronephrosis with normal function and stable ultrasound needs follow-up, not automatic surgery. Declining function or progressive dilation requires surgical referral.</div>
+</section>
+
+<section id="m3-vur">
+<h3 class="sec">2. Vesicoureteral Reflux (VUR)</h3>
+<div class="hook">Vesicoureteral reflux is the retrograde flow of urine from the bladder into the ureter and, in severe cases, into the renal collecting system. The main goal in clinical practice is not simply to make the reflux disappear on imaging, but to prevent febrile UTIs and renal scarring.</div>
+<div class="talk">
+<p>VUR occurs because the ureterovesical junction does not close properly during bladder filling and voiding. The usual anatomical basis is an insufficient intramural ureteral tunnel: a short tunnel allows urine to go back up the ureter.</p>
+<p>Primary VUR is congenital. Secondary VUR may be associated with bladder dysfunction or obstruction, especially posterior urethral valves in boys.</p>
+</div>
+<table>
+<tr><th>Grade</th><th>Description</th></tr>
+<tr><td>I</td><td>Reflux into the ureter only</td></tr>
+<tr><td>II</td><td>Reflux into the ureter and renal pelvis without dilation</td></tr>
+<tr><td>III</td><td>Mild to moderate dilation of the ureter and collecting system</td></tr>
+<tr><td>IV</td><td>Moderate dilation and tortuosity of the ureter</td></tr>
+<tr><td>V</td><td>Severe dilation and tortuosity with significant distortion of the collecting system</td></tr>
+</table>
+<ul class="ref">
+<li><b>Clinical features:</b> recurrent febrile UTIs; pyelonephritis; antenatal hydronephrosis; renal scarring; hypertension; proteinuria in patients with renal damage.</li>
+<li><b>Diagnosis:</b> ultrasound; voiding cystourethrogram (VCUG) is the key study for grading reflux; DMSA scan when assessing renal cortical injury or scarring.</li>
+<li><b>Conservative management:</b> observation; management of constipation and bladder-bowel dysfunction; antibiotic prophylaxis in selected patients; early diagnosis and treatment of febrile UTIs.</li>
+<li><b>Surgical treatment:</b> ureteral reimplantation; endoscopic injection of bulking agents in selected cases.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: Bladder-bowel dysfunction and constipation worsen VUR and must be treated. The primary objective is to prevent febrile UTIs and renal injury rather than simply eliminate reflux on imaging.</div>
+</section>
+
+<section id="m3-megaureter">
+<h3 class="sec">3. Congenital Megaureter</h3>
+<div class="talk">
+<p>Megaureter is an abnormally dilated ureter. It may be obstructive, refluxing, both obstructive and refluxing, or non-obstructive and non-refluxing. Primary obstructive megaureter is commonly associated with an abnormal distal ureteric segment with impaired peristalsis and functional obstruction.</p>
+</div>
+<ul class="ref">
+<li><b>Clinical features:</b> antenatal hydronephrosis; recurrent UTIs; flank or abdominal pain; stones; occasionally hematuria.</li>
+<li><b>Diagnosis:</b> ultrasound; VCUG to assess reflux and exclude bladder or urethral abnormalities; MAG3 renography to assess drainage and renal function.</li>
+<li><b>Treatment:</b> observation in selected cases; antibiotic prophylaxis in selected high-risk infants; surgical intervention for significant obstruction, progressive dilation, recurrent infections, or declining renal function (ureteral reimplantation with tapering or other reconstructive techniques).</li>
+</ul>
+</section>
+
+<section id="m3-ureterocele">
+<h3 class="sec">4. Ureterocele</h3>
+<div class="talk">
+<p>A ureterocele is a cystic dilation of the distal ureter within the bladder or at the bladder neck. Ureteroceles are often associated with duplicated collecting systems. They may be intravesical or ectopic.</p>
+</div>
+<ul class="ref">
+<li><b>Clinical features:</b> recurrent UTIs; obstruction; hydronephrosis; urinary retention; stones; occasionally prolapse of a ureterocele through the urethra in female infants.</li>
+<li><b>Diagnosis:</b> ultrasound; VCUG; MR urography; cystoscopy.</li>
+<li><b>Treatment:</b> observation in selected uncomplicated cases; endoscopic incision or puncture; reconstructive surgery; upper-pole surgery in selected duplex systems with a severely damaged upper segment.</li>
+</ul>
+<div class="miss">DON'T MISS THIS: A prolapsed ureterocele can appear as an interlabial mass in a female infant and may cause bladder outlet obstruction.</div>
+</section>
+
+<section id="m3-ectopic">
+<h3 class="sec">5. Ectopic Ureter</h3>
+<div class="talk">
+<p>An ectopic ureter opens at a site other than the normal position within the urinary bladder. In females it may open into the vestibule, vagina, or urethra. In males it may open into the prostatic urethra, seminal vesicles, vas deferens, or ejaculatory duct.</p>
+<p>In females, the classic presentation is continuous urinary leakage despite normal voluntary voiding, especially in a girl with a normally functioning bladder. In males, ectopic ureters generally do not insert below the external sphincter, so continuous urinary incontinence is less typical.</p>
+</div>
+<ul class="ref">
+<li><b>Other features:</b> UTIs; hydronephrosis; renal dysplasia; urinary obstruction.</li>
+<li><b>Diagnosis:</b> ultrasound; MR urography; CT urography in selected patients; cystoscopy; functional imaging.</li>
+<li><b>Treatment:</b> ureteral reimplantation; ureteroureterostomy; heminephrectomy in selected cases with a poorly functioning renal moiety.</li>
+</ul>
+</section>
+
+<div style="display:flex;gap:12px;margin:18px 0">
+  <button class="testbtn" onclick="openTest(event,'practice',3)" style="flex:1">Take Practice Test 3</button>
+  <button class="testbtn" onclick="openTest(event,'exam',3)" style="flex:1;background:#d64545">Exam Mode M3 (10 Q, 15 min)</button>
+</div>
+<div class="testnote">Open book · answers &amp; explanations shown after submission in Practice mode</div>
+<div class="navrow"><a href="#m2">Back: Module 2</a><a href="#top">Contents</a></div>
 
 <section id="summary">
 <h3 class="sec">Key Take-Home Points</h3>
 <ol class="ref">
-<li>The kidney develops from the ureteric bud and metanephric blastema.</li>
-<li>The ureteric bud forms the collecting system. The metanephric blastema forms the nephrons.</li>
-<li>Abnormal branching causes duplex systems. Abnormal interaction causes dysplasia. Abnormal ascent causes ectopia. Abnormal fusion causes horseshoe kidney.</li>
-<li>Embryology explains why anomalies cluster: urinary and genital tract defects often coexist.</li>
-<li>Embryology gives the logic for diagnostic imaging and for deciding when to observe and when to refer.</li>
+<li>UPJO is a leading cause of antenatal hydronephrosis; MAG3 assesses drainage and function; Anderson-Hynes pyeloplasty is the standard operation when indicated.</li>
+<li>VUR results from an abnormal ureterovesical junction; VCUG grades it; DMSA detects scarring; the goal is to prevent febrile UTIs and renal injury.</li>
+<li>Bladder-bowel dysfunction and constipation must be treated in any child with VUR.</li>
+<li>Ureterocele is often associated with a duplex system and may cause obstruction or prolapse in female infants.</li>
+<li>Continuous urinary leakage despite normal voiding in a girl suggests an ectopic ureter draining the upper pole of a duplex kidney.</li>
 </ol>
 </section>
 
@@ -190,7 +392,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 <div id="test-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(28,35,51,0.9);z-index:9999;overflow-y:auto;padding:20px">
   <div style="max-width:700px;margin:40px auto;background:#fff;border-radius:12px;padding:32px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3)">
     <button onclick="closeTest()" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:24px;cursor:pointer;color:#5b6472">×</button>
-    <h2 id="test-title" style="margin:0 0 8px;font-size:22px;color:#1c2333">Practice Test 1</h2>
+    <h2 id="test-title" style="margin:0 0 8px;font-size:22px;color:#1c2333">Practice Test</h2>
     <div id="test-timer" style="font-size:18px;font-weight:700;color:#d64545;margin-bottom:20px;display:none">15:00</div>
     <div id="test-content"></div>
 
@@ -228,6 +430,60 @@ const M1_BANK = [
   {bank:15, q:"Which sequence correctly represents the embryological stages of kidney development?", o:["Metanephros, mesonephros, pronephros","Pronephros, mesonephros, metanephros","Mesonephros, pronephros, metanephros","Pronephros, metanephros, mesonephros"], a:1, e:"Kidney development passes through the pronephros (rudimentary), mesonephros (temporary), and metanephros (permanent).", l:"#m1-stages", lt:"Stages of kidney development"}
 ];
 
+const M2_BANK = [
+  {bank:16, q:"Duplicated collecting system in a duplex kidney results from:", o:["Failure of ureteric bud formation","Abnormal ascent of the kidney","Abnormal branching or duplication of the ureteric bud","Abnormal fusion of the lower poles"], a:2, e:"Abnormal branching or duplication of the ureteric bud produces a duplicated collecting system.", l:"#m2-duplex", lt:"Duplex kidney"},
+  {bank:17, q:"In incomplete duplication of the collecting system, the two ureters:", o:["Open separately into the bladder","Unite before entering the bladder","Both end in the urethra","Always form a ureterocele"], a:1, e:"In incomplete duplication, the two ureters unite before entering the bladder, forming a Y-shaped ureter.", l:"#m2-duplex", lt:"Duplex kidney"},
+  {bank:18, q:"Which statement matches the Weigert-Meyer law in complete ureteral duplication?", o:["Upper pole ureter opens lower and more medially; lower pole ureter opens higher and more laterally","Upper pole ureter opens higher and laterally; lower pole ureter opens lower and medially","Both ureters open at the same point of the trigone","Both ureters end in the prostatic urethra"], a:0, e:"By the Weigert-Meyer law, the upper pole ureter inserts lower and more medially; the lower pole ureter inserts higher and more laterally.", l:"#m2-duplex", lt:"Weigert-Meyer law"},
+  {bank:19, q:"In a complete duplex kidney, which moiety is most prone to obstruction and ureterocele?", o:["Lower pole moiety","Both moieties equally","Upper pole moiety","Renal pelvis"], a:2, e:"The upper pole ureter opens lower and more medially and is prone to obstruction and ureterocele.", l:"#m2-duplex", lt:"Upper vs lower pole problems"},
+  {bank:20, q:"In a complete duplex kidney, which moiety is most prone to vesicoureteral reflux?", o:["Lower pole moiety","Upper pole moiety","Collecting duct","Ureteropelvic junction"], a:0, e:"The lower pole ureter opens near the normal trigone with a shorter intramural tunnel, so it is prone to VUR.", l:"#m2-duplex", lt:"Upper vs lower pole problems"},
+  {bank:21, q:"A young girl has continuous urinary leakage despite normal voiding and a normal bladder. Which anomaly should be suspected?", o:["Posterior urethral valves","Horseshoe kidney","Simple hydrocele","Ectopic ureter draining the upper pole of a duplex kidney"], a:3, e:"An ectopic upper pole ureter opening below the sphincter (vestibule or vagina) causes continuous leakage despite normal voiding.", l:"#m2-duplex", lt:"Ectopic ureter in duplex system"},
+  {bank:22, q:"Which combination of imaging studies best evaluates a suspected duplex kidney with ureterocele and VUR?", o:["Plain abdominal X-ray and urinalysis","Ultrasound, VCUG, and MR or CT urography","Only serum creatinine and ultrasound","Cystoscopy alone"], a:1, e:"Ultrasound assesses hydronephrosis; VCUG detects VUR; MR or CT urography delineates the anatomy.", l:"#m2-duplex", lt:"Duplex kidney diagnosis"},
+  {bank:23, q:"Unilateral renal agenesis results primarily from:", o:["Abnormal fusion of the kidneys","Progesterone exposure","Failure of ureteric bud formation","Vesicoureteral reflux"], a:2, e:"Failure of ureteric bud formation prevents induction of the metanephric blastema, leading to renal agenesis.", l:"#m2-agenesis", lt:"Renal agenesis"},
+  {bank:24, q:"A newborn boy is found to have unilateral renal agenesis. What should be evaluated next?", o:["Only urine osmolality","Evaluate the genital tract and the solitary kidney","Immediate nephrectomy","Only bladder capacity"], a:1, e:"Urinary and genital tracts develop together; unilateral renal agenesis may be associated with genital anomalies and anomalies of the solitary kidney.", l:"#m2-agenesis", lt:"Renal agenesis"},
+  {bank:25, q:"Bilateral renal agenesis is characterized by:", o:["Compensatory renal hypertrophy","Normal amniotic fluid volume","Asymptomatic adult presentation","Oligohydramnios and pulmonary hypoplasia"], a:3, e:"Bilateral renal agenesis causes severe oligohydramnios or anhydramnios, leading to pulmonary hypoplasia.", l:"#m2-agenesis", lt:"Renal agenesis"},
+  {bank:26, q:"Unilateral multicystic dysplastic kidney (MCDK) with a normal contralateral kidney is usually managed by:", o:["Conservative observation with monitoring of the contralateral kidney","Immediate nephrectomy in all cases","Chemotherapy","Dialysis"], a:0, e:"Most unilateral MCDK cases are managed conservatively with clinical follow-up, blood pressure monitoring, and ultrasound monitoring.", l:"#m2-dysplasia", lt:"MCDK management"},
+  {bank:27, q:"Renal hypoplasia is best defined as:", o:["Multiple cysts replacing the entire kidney","Fusion of both kidneys","Reduced number of nephrons in a congenitally small kidney","Absence of the ureteric bud"], a:2, e:"Renal hypoplasia is a congenitally small kidney with a reduced number of nephrons.", l:"#m2-hypoplasia", lt:"Renal hypoplasia"},
+  {bank:28, q:"An ectopic pelvic kidney is typically associated with:", o:["Failure of ureteric bud formation","Abnormal ascent with abnormal blood supply","Complete duplication of the ureters","Posterior urethral valves"], a:1, e:"Ectopic kidney results from abnormal ascent or migration and often has an abnormal vascular supply.", l:"#m2-ectopia", lt:"Ectopic kidney"},
+  {bank:29, q:"Which indication requires treatment of an ectopic kidney?", o:["Any pelvic position on ultrasound","Only female sex","Obstruction, recurrent infections, or stones","Asymptomatic normal function"], a:2, e:"An asymptomatic ectopic kidney with preserved function requires no treatment; treat obstruction, recurrent infections, or stones.", l:"#m2-ectopia", lt:"Ectopic kidney"},
+  {bank:30, q:"Which vessel impedes normal ascent of a horseshoe kidney?", o:["Inferior mesenteric artery","Renal artery","Internal iliac artery","Median sacral artery"], a:0, e:"The fused isthmus cannot pass the inferior mesenteric artery, so the horseshoe kidney stays lower than normal.", l:"#m2-fusion", lt:"Horseshoe kidney"},
+  {bank:31, q:"Which complications are commonly associated with horseshoe kidney?", o:["Posterior urethral valves and epididymitis","Ureteropelvic junction obstruction, stones, and vesicoureteral reflux","Bilateral renal agenesis","Testicular torsion"], a:1, e:"Horseshoe kidney is associated with UPJ obstruction, renal stones, and vesicoureteral reflux.", l:"#m2-fusion", lt:"Horseshoe kidney"},
+  {bank:32, q:"Crossed renal ectopia is defined as:", o:["A small kidney with reduced nephrons","Fusion of the lower poles in the midline","Absence of one kidney","A kidney located on the opposite side of the body, often fused to the other kidney"], a:3, e:"In crossed renal ectopia, one kidney lies on the opposite side and frequently fuses with the normally positioned kidney.", l:"#m2-fusion", lt:"Crossed renal ectopia"},
+  {bank:33, q:"Which surgical option is appropriate for a duplex kidney with a severely damaged, non-functioning moiety and recurrent infections?", o:["Simple nephrectomy of the entire normal kidney","Heminephrectomy of the damaged moiety","Urethrotomy","Orchidopexy"], a:1, e:"Heminephrectomy removes the damaged non-functioning moiety while preserving the healthy part of the kidney.", l:"#m2-duplex", lt:"Duplex kidney surgery"}
+];
+
+const M3_BANK = [
+  {bank:34, q:"Congenital UPJ obstruction most often presents with:", o:["Gross haematuria in adults","Antenatal hydronephrosis","High blood pressure at birth","Urinary incontinence"], a:1, e:"Congenital UPJO is one of the most common causes of antenatally detected hydronephrosis.", l:"#m3-upjo", lt:"UPJO and hydronephrosis"},
+  {bank:35, q:"Which mechanism causes congenital UPJ obstruction?", o:["Intrinsic narrowing or abnormal peristalsis at the UPJ","Short intramural ureteric tunnel","Ectopic ureterocele in the bladder","Absence of the ureteric bud"], a:0, e:"Intrinsic narrowing, abnormal smooth muscle, or abnormal peristalsis at the UPJ impairs urine drainage.", l:"#m3-upjo", lt:"UPJO and hydronephrosis"},
+  {bank:36, q:"Which study evaluates drainage and differential renal function in suspected UPJO?", o:["Plain abdominal X-ray","VCUG","Diuretic renography (MAG3)","Cystoscopy"], a:2, e:"Diuretic renography (MAG3) evaluates drainage and differential renal function.", l:"#m3-upjo", lt:"UPJO diagnosis"},
+  {bank:37, q:"Which finding is a clear indication for pyeloplasty in UPJO?", o:["Any mild dilation on ultrasound","Progressive hydronephrosis or declining differential renal function","Female sex","Normal renal function with stable mild dilation"], a:1, e:"Indications include progressive hydronephrosis, declining function, poor drainage with other findings, recurrent infections, and significant symptoms.", l:"#m3-upjo", lt:"UPJO surgery"},
+  {bank:38, q:"The standard reconstructive operation for clinically significant UPJ obstruction is:", o:["Dismembered pyeloplasty (Anderson-Hynes)","Ureteral reimplantation","Endoscopic injection of bulking agents","Bladder augmentation"], a:0, e:"Dismembered pyeloplasty (Anderson-Hynes) is the standard operation for UPJO.", l:"#m3-upjo", lt:"UPJO surgery"},
+  {bank:39, q:"First-line imaging in a child with suspected hydronephrosis is:", o:["Renal ultrasound","Bone scan","Barium enema","Chest X-ray"], a:0, e:"Renal ultrasound assesses hydronephrosis and parenchymal thickness.", l:"#m3-upjo", lt:"UPJO diagnosis"},
+  {bank:40, q:"A child has mild unilateral hydronephrosis, normal differential renal function, and stable dilation on follow-up. Best management is:", o:["Immediate nephrectomy","Conservative observation with serial ultrasound","Immediate dialysis","Radical prostatectomy"], a:1, e:"Mild hydronephrosis with preserved function and stable or improving dilation is managed conservatively with serial ultrasound.", l:"#m3-upjo", lt:"UPJO management"},
+  {bank:41, q:"Vesicoureteral reflux occurs primarily because of:", o:["Short intramural ureteric tunnel / abnormal ureterovesical junction","Crossing renal vessels at the UPJ","Absence of the ureteric bud","Renal fusion anomaly"], a:0, e:"VUR occurs due to an abnormal ureterovesical junction, particularly an insufficient intramural ureteral tunnel.", l:"#m3-vur", lt:"VUR mechanism"},
+  {bank:42, q:"Which VCUG grade corresponds to severe dilation and tortuosity with significant distortion of the collecting system?", o:["Grade I","Grade II","Grade IV","Grade V"], a:3, e:"Grade V VUR shows severe dilation and tortuosity with significant distortion of the collecting system.", l:"#m3-vur", lt:"VUR grading"},
+  {bank:43, q:"Which study is the key test for detecting and grading vesicoureteral reflux?", o:["Voiding cystourethrogram (VCUG)","Renal ultrasound","DMSA scan","Urine culture"], a:0, e:"VCUG demonstrates retrograde flow and grades VUR from I to V.", l:"#m3-vur", lt:"VUR diagnosis"},
+  {bank:44, q:"Which imaging study is best for detecting renal cortical scarring in a child with VUR?", o:["Renal ultrasound","DMSA scan","Plain abdominal film","Cystoscopy"], a:1, e:"DMSA scan assesses renal cortical injury and scarring.", l:"#m3-vur", lt:"VUR complications"},
+  {bank:45, q:"What is the primary objective of VUR management?", o:["Only to eliminate reflux on imaging","To prevent febrile UTIs and renal injury","To avoid all antibiotics","To treat only adults"], a:1, e:"The primary objective is to prevent febrile UTIs and renal injury rather than simply eliminate reflux on imaging.", l:"#m3-vur", lt:"VUR management"},
+  {bank:46, q:"Which conservative measure is essential in a child with VUR and recurrent febrile UTIs?", o:["Management of constipation and bladder-bowel dysfunction","Immediate nephrectomy","High-dose intravenous antibiotics for months","No follow-up"], a:0, e:"Management of constipation and bladder-bowel dysfunction is part of conservative VUR care.", l:"#m3-vur", lt:"VUR management"},
+  {bank:47, q:"Which situation may require surgical treatment of VUR?", o:["Breakthrough febrile UTIs or high-risk/high-grade VUR","Asymptomatic grade I VUR with no infections","Normal VCUG","Normal DMSA scan"], a:0, e:"Surgical treatment (ureteral reimplantation or endoscopic bulking agents) is considered in selected high-risk cases and breakthrough febrile UTIs.", l:"#m3-vur", lt:"VUR surgery"},
+  {bank:48, q:"A girl has recurrent febrile UTIs and a normal renal ultrasound. What is the next appropriate step?", o:["Repeat ultrasound and ignore","VCUG to evaluate for VUR","Immediate bladder removal","Bone scan"], a:1, e:"Recurrent febrile UTIs warrant evaluation for VUR with VCUG.", l:"#m3-vur", lt:"VUR diagnosis"},
+  {bank:49, q:"Which long-term complications are associated with VUR and renal damage?", o:["Only microscopic haematuria","Renal scarring, hypertension, and proteinuria","Inguinal hernia","Testicular torsion"], a:1, e:"VUR with pyelonephritis can cause renal scarring, hypertension, and proteinuria.", l:"#m3-vur", lt:"VUR complications"},
+  {bank:50, q:"Primary obstructive megaureter is commonly associated with:", o:["Impaired peristalsis of the distal ureteric segment with functional obstruction","Absence of the ureteric bud","Renal vein thrombosis","Ectopic kidney"], a:0, e:"Primary obstructive megaureter usually has an abnormal distal ureteric segment with impaired peristalsis.", l:"#m3-megaureter", lt:"Megaureter"},
+  {bank:51, q:"Which investigations are used to evaluate congenital megaureter?", o:["Ultrasound, VCUG, and MAG3 renography","Only urine culture","Only bone scan","Only cystoscopy"], a:0, e:"Ultrasound, VCUG, and MAG3 renography evaluate dilation, reflux, drainage, and renal function.", l:"#m3-megaureter", lt:"Megaureter"},
+  {bank:52, q:"A ureterocele is:", o:["Cystic dilation of the distal ureter within the bladder or at the bladder neck","Dilation of the renal pelvis","Outpouching of the bladder wall","Stricture of the penile urethra"], a:0, e:"A ureterocele is a cystic dilation of the distal ureter within the bladder or at the bladder neck.", l:"#m3-ureterocele", lt:"Ureterocele"},
+  {bank:53, q:"Ureteroceles are frequently associated with:", o:["Duplicated collecting systems","Renal agenesis","Autosomal dominant polycystic kidney disease","Undescended testis"], a:0, e:"Ureteroceles are often associated with duplicated collecting systems.", l:"#m3-ureterocele", lt:"Ureterocele"},
+  {bank:54, q:"A female infant presents with an interlabial mass and urinary retention. Which congenital anomaly may prolapse through the urethra?", o:["Prolapsed ureterocele","Posterior urethral valves","Testicular torsion","Phimosis"], a:0, e:"A ureterocele can occasionally prolapse through the urethra in female infants.", l:"#m3-ureterocele", lt:"Ureterocele"},
+  {bank:55, q:"A girl has continuous urinary leakage despite normal voluntary voiding and a normal bladder. What is the classic cause?", o:["Ectopic ureter opening below the sphincter","Posterior urethral valves","Bladder exstrophy","Urethral stricture in a boy"], a:0, e:"Continuous leakage despite normal voiding suggests an ectopic ureter draining below the external sphincter, often from the upper pole of a duplex kidney.", l:"#m3-ectopic", lt:"Ectopic ureter"},
+  {bank:56, q:"Why is continuous urinary incontinence less typical in males with an ectopic ureter?", o:["They usually insert above the external sphincter","Males have no bladder","Males have no ureters","Males always have end-stage renal disease"], a:0, e:"In males, ectopic ureters generally insert above the external sphincter, so continuous incontinence is less typical.", l:"#m3-ectopic", lt:"Ectopic ureter"},
+  {bank:57, q:"Which surgical option is appropriate for an ectopic ureter draining a non-functioning upper pole of a duplex kidney?", o:["Heminephrectomy or ureteroureterostomy of the non-functioning upper pole","Bilateral nephrectomy","Only bladder catheterisation","No evaluation"], a:0, e:"Treatment depends on function and anatomy; heminephrectomy or ureteroureterostomy is used for a poorly functioning moiety.", l:"#m3-ectopic", lt:"Ectopic ureter surgery"}
+];
+
+function getBank(moduleNum) {
+  if (moduleNum === 2) return M2_BANK;
+  if (moduleNum === 3) return M3_BANK;
+  return M1_BANK;
+}
+
 let currentMode = 'practice';
 let currentModule = 1;
 let examQuestions = [];
@@ -263,11 +519,11 @@ function openTest(evt, mode, moduleNum) {
   ybtn.disabled = false;
   ybtn.textContent = 'Send result to teacher';
 
-  const bank = M1_BANK;
+  const bank = getBank(currentModule);
 
   if (mode === 'exam') {
     examQuestions = shuffleArray([...bank]).slice(0, 10);
-    document.getElementById('test-title').textContent = 'Exam Mode M1 — 10 Random Questions';
+    document.getElementById('test-title').textContent = 'Exam Mode M' + currentModule + ' — 10 Random Questions';
     document.getElementById('test-timer').style.display = 'block';
     timeLeft = 900;
     updateTimer();
@@ -278,7 +534,7 @@ function openTest(evt, mode, moduleNum) {
     }, 1000);
   } else {
     examQuestions = [...bank];
-    document.getElementById('test-title').textContent = 'Practice Test 1 — Foundations';
+    document.getElementById('test-title').textContent = 'Practice Test ' + currentModule;
     document.getElementById('test-timer').style.display = 'none';
   }
 
@@ -289,7 +545,7 @@ function openTest(evt, mode, moduleNum) {
 function updateTimer() {
   const m = Math.floor(timeLeft / 60).toString().padStart(2, '0');
   const s = (timeLeft % 60).toString().padStart(2, '0');
-  document.getElementById('test-timer').textContent = `⏱ ${m}:${s}`;
+  document.getElementById('test-timer').textContent = 'Time: ' + m + ':' + s;
 }
 
 function renderQuestions() {
