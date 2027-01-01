@@ -971,7 +971,7 @@ function sendToYandex() {
   const payload = {
     name: nameInput.value.trim(),
     group: groupInput.value.trim(),
-    module: currentMode === 'final' ? 'Final Exam' : 'Module ' + currentModule,
+    module: (currentMode === 'final') ? 'Final Comprehensive Exam' : ('Module ' + currentModule),
     score: `${lastScore}/${lastTotal}`,
     details: details
   };
