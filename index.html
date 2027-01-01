@@ -68,7 +68,7 @@ ul.ref,ol.ref{margin:10px 0;padding-left:22px}ul.ref li,ol.ref li{margin:4px 0}
 </div></div>
 
 <div class="chips">
-<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Kidneys</a><a href="#m3">M3 Ureters &amp; VUR</a><a href="#m4">M4 Bladder &amp; Urethra</a><a href="#m5">M5 Male Genital</a><a href="#m6">M6 Exstrophy &amp; Synthesis</a>
+<a href="#top">Home</a><a href="#m1">M1 Foundations</a><a href="#m2">M2 Kidneys</a><a href="#m3">M3 Ureters &amp; VUR</a><a href="#m4">M4 Bladder &amp; Urethra</a><a href="#m5">M5 Male Genital</a><a href="#m6">M6 Exstrophy &amp; Synthesis</a><a href="#final-exam">Final Exam</a>
 </div>
 
 <div class="layout">
@@ -782,13 +782,15 @@ function getBank(moduleNum) {
 }
 
 function getFinalExamQuestions() {
-  const p2 = shuffleArray([...M1_BANK]).slice(0, 2);
-  const p4 = shuffleArray([...M2_BANK]).slice(0, 4);
-  const p6 = shuffleArray([...M3_BANK]).slice(0, 6);
-  const p3 = shuffleArray([...M4_BANK]).slice(0, 3);
-  const p2b = shuffleArray([...M5_BANK]).slice(0, 2);
-  const p3b = shuffleArray([...M6_BANK]).slice(0, 3);
-    return shuffleArray([...p2, ...p4, ...p6, ...p3, ...p2b, ...p3b]);
+  const banks = [M1_BANK, M2_BANK, M3_BANK, M4_BANK, M5_BANK, M6_BANK];
+  const picked = [];
+  banks.forEach(bank => {
+    picked.push(...shuffleArray([...bank]).slice(0, 3));
+  });
+  const all = [...M1_BANK, ...M2_BANK, ...M3_BANK, ...M4_BANK, ...M5_BANK, ...M6_BANK];
+  const remaining = all.filter(q => !picked.includes(q));
+  picked.push(...shuffleArray(remaining).slice(0, 2));
+  return shuffleArray(picked);
 }
 
 let currentMode = 'practice';
